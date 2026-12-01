@@ -1,1 +1,1 @@
-https://suites-bears-mustang-vid.trycloudflare.com
+https://api.trycloudflare.com
